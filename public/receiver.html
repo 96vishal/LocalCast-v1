@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LocalCast · Receiver</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="shell receiver">
+  <header class="top"><span class="brand"><span class="brand-icon" aria-hidden="true">LC</span> LocalCast</span><span class="tag"><i></i> Receiver</span></header>
+  <section id="pair-panel" class="pair-panel">
+    <h1>Ready to cast</h1><p>Enter this code on the LocalCast sender on your MacBook.</p>
+    <div id="pair-code" class="pair-code" aria-label="Pairing code">······</div>
+    <div id="status" class="status" role="status">Checking browser…</div>
+    <button id="new-code" type="button" class="secondary">New pairing code</button>
+    <a class="diag-link" href="/diagnostics">Browser diagnostics</a>
+  </section>
+  <section id="player-panel" class="player-panel" hidden>
+    <div class="panel-head"><h2>Live screen</h2><span id="connection" class="tag">Connecting</span></div>
+    <div id="screen" class="screen receiver-screen"><video id="video" autoplay muted playsinline></video></div>
+    <div class="controls"><button id="sound" class="primary" type="button" disabled>Enable sound</button><button id="fullscreen" class="secondary" type="button">Fullscreen</button><button id="disconnect" class="secondary" type="button">Disconnect</button></div>
+    <p id="play-status" class="hint" role="status">Waiting for video…</p>
+    <p id="stats" class="hint"></p>
+  </section>
+  <footer>Local network only · Keep this receiver open.</footer>
+  <noscript>JavaScript must be enabled to receive a cast.</noscript>
+</main><script src="/common.js"></script><script src="/receiver.js"></script></body></html>
